@@ -15,7 +15,7 @@ Reseam Keyring can't make a bad patch safe. A patch inside YouTube can use the a
 
 ## Remove it
 
-Uninstall it like any other app, in Android's settings. Your patched apps are signed out and ask to set it up again the next time you sign in. To also end the login on Google's side, remove the device at [myaccount.google.com/device-activity](https://myaccount.google.com/device-activity).
+Uninstall it like any other app, in Android's settings. Your patched apps are signed out and ask to set it up again the next time you sign in. YouTube and YouTube Music also delete what you downloaded in them. To also end the login on Google's side, remove the device at [myaccount.google.com/device-activity](https://myaccount.google.com/device-activity).
 
 ## How it works
 
