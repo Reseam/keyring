@@ -4,6 +4,7 @@
 package app.reseam.keyring
 
 internal const val OAUTH2 = "oauth2:"
+internal const val SCOPE = "https://www.googleapis.com/auth/"
 internal const val ID_TOKEN = "audience:server:client_id:"
 // The token type Play services answers with the account's ID instead of a token.
 internal const val ACCOUNT_ID = "^^_account_id_^^"
@@ -28,7 +29,6 @@ internal class Client(
     }
 }
 
-private const val SCOPE = "https://www.googleapis.com/auth/"
 private const val META_SIGNATURE = "8a3c4b262d721acd49a4bf97d5213199c86fa2b9"
 private const val META_AUDIENCE = "15057814354-80cg059cn49j6kmhhkjam4b00on1gb2n.apps.googleusercontent.com"
 

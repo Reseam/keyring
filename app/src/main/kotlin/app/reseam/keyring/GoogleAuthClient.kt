@@ -53,30 +53,23 @@ internal class GoogleAuthClient(context: Context) {
         return Credentials(response.getValue("Email"), response.getValue("Token"))
     }
 
-    fun appToken(
-        email: String,
-        masterToken: String,
-        app: String,
-        signature: String,
-        scope: String,
-        requestOptions: String? = null,
-    ): AppToken {
+    fun appToken(email: String, masterToken: String, client: Client, type: String, options: String?): AppToken {
         val response = post(
-            "service" to scope,
-            "app" to app,
-            "client_sig" to signature,
-            "callerPkg" to app,
-            "callerSig" to signature,
+            "service" to type,
+            "app" to client.googlePackage,
+            "client_sig" to client.signature,
+            "callerPkg" to client.googlePackage,
+            "callerSig" to client.signature,
             "Email" to email,
             "Token" to masterToken,
             "has_permission" to "1",
             "get_accountid" to "1",
-            "token_request_options" to requestOptions,
+            "token_request_options" to options,
         )
         return AppToken(
             response.getValue("Auth"),
             response.getValue("Expiry").toLong(),
-            (response["grantedScopes"] ?: scope.removePrefix("oauth2:")).split(' '),
+            (response["grantedScopes"] ?: type.removePrefix(OAUTH2)).split(' '),
             response["accountId"],
         )
     }

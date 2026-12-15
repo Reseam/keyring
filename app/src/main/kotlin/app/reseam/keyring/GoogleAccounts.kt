@@ -44,13 +44,13 @@ internal class GoogleAccounts(context: Context) {
 
     private fun request(account: Account, client: Client, type: String, options: String? = null): AppToken {
         val masterToken = manager.getPassword(account) ?: throw AuthException("BadAuthentication")
-        return google.appToken(account.name, masterToken, client.googlePackage, client.signature, type, options)
+        return google.appToken(account.name, masterToken, client, type, options)
     }
 
     // Google sends the ID with any token, so one for the basic profile scope fetches it.
     private fun accountId(account: Account, client: Client): String =
         manager.getUserData(account, USER_DATA_ACCOUNT_ID)
-            ?: request(account, client, "${OAUTH2}https://www.googleapis.com/auth/userinfo.profile").accountId
+            ?: request(account, client, "$OAUTH2${SCOPE}userinfo.profile").accountId
                 ?.also { manager.setUserData(account, USER_DATA_ACCOUNT_ID, it) }
             ?: throw AuthException("ServiceUnavailable")
 
