@@ -4,6 +4,7 @@
 
 package app.reseam.keyring
 
+import android.app.Activity
 import android.os.Build
 import android.telephony.TelephonyManager
 import android.view.inputmethod.InputMethodManager
@@ -16,7 +17,7 @@ private const val FIDO2_NOT_SUPPORTED = 9
 
 /** What the page asks of its Android host. Calls for steps a phone alone cannot take answer empty. */
 @Suppress("unused")
-internal class SignInBridge(private val activity: SignInActivity, private val page: SignInPage, private val webView: WebView) {
+internal class SignInBridge(private val activity: Activity, private val page: SignInPage, private val webView: WebView) {
     @JavascriptInterface fun showView() = page.show()
 
     @JavascriptInterface fun closeView() = page.close(EMBEDDED_SETUP_URL)

@@ -5,7 +5,6 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
 
-    <!-- Play services, and every app in Clients.kt. -->
     <queries>
         <package android:name="com.google.android.gms" />
         <package android:name="app.reseam.android.youtube" />

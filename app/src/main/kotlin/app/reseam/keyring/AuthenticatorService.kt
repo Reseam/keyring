@@ -16,7 +16,7 @@ import android.os.IBinder
 import android.util.Log
 import java.io.IOException
 
-private const val TAG = "ReseamKeyring"
+internal const val TAG = "ReseamKeyring"
 private const val OPTION_NONCE = "nonce"
 private const val RESULT_EXPIRES_AT = "expiresAt"
 private const val RESULT_SCOPES = "scopes"
