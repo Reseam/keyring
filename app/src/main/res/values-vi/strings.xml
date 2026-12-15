@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sign_in_to">Đăng nhập vào <xliff:g id="app">%1$s</xliff:g></string>
+    <string name="add_account">Thêm tài khoản khác</string>
+    <string name="sign_in_unreachable">Không thể kết nối với Google. Hãy kiểm tra kết nối rồi thử lại.</string>
+    <string name="sign_in_refused">Google không chấp nhận lần đăng nhập này. Hãy thử lại sau vài phút.</string>
+    <string name="try_again">Thử lại</string>
+</resources>

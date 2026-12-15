@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name" translatable="false">Reseam Keyring</string>
+    <string name="sign_in_to">Sign in to <xliff:g id="app">%1$s</xliff:g></string>
+    <string name="add_account">Add another account</string>
+    <string name="sign_in_unreachable">Couldn\'t reach Google. Check your connection and try again.</string>
+    <string name="sign_in_refused">Google didn\'t accept this sign-in. Try again in a few minutes.</string>
+    <string name="try_again">Try again</string>
+</resources>

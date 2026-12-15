@@ -1,0 +1,21 @@
+// SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
+rootProject.name = "reseam-keyring"
+
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+include(":app")

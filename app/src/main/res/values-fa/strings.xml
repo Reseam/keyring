@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sign_in_to">ورود به <xliff:g id="app">%1$s</xliff:g></string>
+    <string name="add_account">افزودن حساب دیگر</string>
+    <string name="sign_in_unreachable">دسترسی به Google ممکن نشد. اتصال خود را بررسی کنید و دوباره امتحان کنید.</string>
+    <string name="sign_in_refused">Google این ورود را نپذیرفت. چند دقیقهٔ دیگر دوباره امتحان کنید.</string>
+    <string name="try_again">امتحان دوباره</string>
+</resources>

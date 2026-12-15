@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sign_in_to">登入 <xliff:g id="app">%1$s</xliff:g></string>
+    <string name="add_account">新增其他帳號</string>
+    <string name="sign_in_unreachable">無法連線至 Google。請檢查網路連線，然後再試一次。</string>
+    <string name="sign_in_refused">Google 未接受這次登入。請過幾分鐘再試一次。</string>
+    <string name="try_again">再試一次</string>
+</resources>

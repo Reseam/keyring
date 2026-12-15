@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sign_in_to">Accedi a <xliff:g id="app">%1$s</xliff:g></string>
+    <string name="add_account">Aggiungi un altro account</string>
+    <string name="sign_in_unreachable">Impossibile raggiungere Google. Controlla la connessione e riprova.</string>
+    <string name="sign_in_refused">Google non ha accettato questo accesso. Riprova tra qualche minuto.</string>
+    <string name="try_again">Riprova</string>
+</resources>

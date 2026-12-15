@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sign_in_to">ลงชื่อเข้าใช้ <xliff:g id="app">%1$s</xliff:g></string>
+    <string name="add_account">เพิ่มบัญชีอื่น</string>
+    <string name="sign_in_unreachable">ติดต่อ Google ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</string>
+    <string name="sign_in_refused">Google ไม่ยอมรับการลงชื่อเข้าใช้นี้ ลองอีกครั้งในอีกไม่กี่นาที</string>
+    <string name="try_again">ลองอีกครั้ง</string>
+</resources>

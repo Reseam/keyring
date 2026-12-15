@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sign_in_to"><xliff:g id="app">%1$s</xliff:g> में साइन इन करें</string>
+    <string name="add_account">दूसरा खाता जोड़ें</string>
+    <string name="sign_in_unreachable">Google से संपर्क नहीं हो सका। अपना कनेक्शन जांचें और फिर से कोशिश करें।</string>
+    <string name="sign_in_refused">Google ने यह साइन-इन स्वीकार नहीं किया। कुछ मिनट बाद फिर से कोशिश करें।</string>
+    <string name="try_again">फिर कोशिश करें</string>
+</resources>
