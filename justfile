@@ -12,7 +12,8 @@ release tag:
     chmod +x {{ reseam }}
     echo "$ANDROID_KEYSTORE_B64" | base64 -d > build/keystore.jks
     RESEAM_KEYSTORE="$PWD/build/keystore.jks" {{ gradle }} :app:stageRelease -PkeyringVersion={{ tag }}
-    {{ reseam }} release files app/build/release --tag {{ tag }}
+    # Patch releases download the version they pin, so none is ever deleted.
+    {{ reseam }} release files app/build/release --tag {{ tag }} --to s3://reseam-releases/keyring --forge-release
     # The GitHub mirror gets the same file, as a second place to download it from.
     git push "https://x-access-token:$MIRROR_RELEASE_TOKEN@github.com/Reseam/keyring.git" refs/tags/{{ tag }}
     GITHUB_SERVER_URL=https://github.com GITHUB_API_URL=https://api.github.com RELEASE_TOKEN="$MIRROR_RELEASE_TOKEN" \

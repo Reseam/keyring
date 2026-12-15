@@ -44,7 +44,7 @@ Add it to `Clients.kt` with the fewest scopes it works with, and to `<queries>` 
 
 ## Release
 
-Push a `vX.Y.Z` tag. CI builds the APK, signs it with the same key as Reseam Manager, which installs only helpers signed with its own key, and attaches it to the release. Then set the version and the APK's SHA-256 in the patches' `build.gradle.kts`.
+Push a `vX.Y.Z` tag. CI builds the APK, signs it with the same key as Reseam Manager, which installs only helpers signed with its own key, and uploads it to `cdn.reseam.app/keyring/<tag>/`. Every version stays there, because each patches release downloads the one it pins. Then set the version and the APK's SHA-256 in the patches' `build.gradle.kts`.
 
 ## License
 
