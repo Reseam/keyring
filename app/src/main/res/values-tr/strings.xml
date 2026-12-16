@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">Google\'a ulaşılamadı. Bağlantınızı kontrol edip tekrar deneyin.</string>
     <string name="sign_in_refused">Google bu oturum açma işlemini kabul etmedi. Birkaç dakika sonra tekrar deneyin.</string>
     <string name="try_again">Yeniden dene</string>
+    <string name="no_accounts">Henüz hesap yok. YouTube gibi yamalı bir uygulamadan oturum açtığınızda hesap burada görünür.</string>
+    <string name="used_by">Kullanan uygulamalar: <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">Hiçbir uygulama kullanmıyor</string>
+    <string name="remove_account"><xliff:g id="account">%1$s</xliff:g> kaldırılsın mı?</string>
+    <string name="remove_account_message">Bu hesabı kullanan uygulamalarda oturum kapatılır. YouTube ve YouTube Music, indirdiklerinizi de siler.</string>
+    <string name="remove">Kaldır</string>
 </resources>

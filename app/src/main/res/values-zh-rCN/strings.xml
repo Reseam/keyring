@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">无法连接到 Google。请检查网络连接，然后重试。</string>
     <string name="sign_in_refused">Google 未接受此次登录。请过几分钟再试。</string>
     <string name="try_again">重试</string>
+    <string name="no_accounts">还没有帐户。从 YouTube 等打补丁后的应用登录后，帐户会显示在这里。</string>
+    <string name="used_by">使用此帐户的应用：<xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">没有应用使用</string>
+    <string name="remove_account">要移除 <xliff:g id="account">%1$s</xliff:g> 吗？</string>
+    <string name="remove_account_message">使用此帐户的应用将退出登录。YouTube 和 YouTube Music 还会删除你在其中下载的内容。</string>
+    <string name="remove">移除</string>
 </resources>

@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">تعذّر الوصول إلى Google. تحقّق من اتصالك وأعد المحاولة.</string>
     <string name="sign_in_refused">لم يقبل Google تسجيل الدخول هذا. أعد المحاولة بعد بضع دقائق.</string>
     <string name="try_again">إعادة المحاولة</string>
+    <string name="no_accounts">لا توجد حسابات بعد. سجّل الدخول من تطبيق معدَّل، مثل YouTube، وسيظهر الحساب هنا.</string>
+    <string name="used_by">يستخدمه <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">لا يستخدمه أي تطبيق</string>
+    <string name="remove_account">هل تريد إزالة <xliff:g id="account">%1$s</xliff:g>؟</string>
+    <string name="remove_account_message">سيُسجَّل خروج التطبيقات التي تستخدم هذا الحساب. وسيحذف YouTube وYouTube Music أيضًا ما نزّلته فيهما.</string>
+    <string name="remove">إزالة</string>
 </resources>

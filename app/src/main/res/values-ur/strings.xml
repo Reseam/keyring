@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">Google سے رابطہ نہیں ہو سکا۔ اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
     <string name="sign_in_refused">Google نے یہ سائن ان قبول نہیں کیا۔ چند منٹ بعد دوبارہ کوشش کریں۔</string>
     <string name="try_again">دوبارہ کوشش کریں</string>
+    <string name="no_accounts">ابھی کوئی اکاؤنٹ نہیں۔ YouTube جیسی کسی پیچ شدہ ایپ سے سائن ان کریں، پھر اکاؤنٹ یہاں نظر آئے گا۔</string>
+    <string name="used_by">استعمال کرنے والی ایپس: <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">کوئی ایپ استعمال نہیں کر رہی</string>
+    <string name="remove_account"><xliff:g id="account">%1$s</xliff:g> ہٹائیں؟</string>
+    <string name="remove_account_message">اس اکاؤنٹ کو استعمال کرنے والی ایپس سائن آؤٹ ہو جائیں گی۔ YouTube اور YouTube Music آپ کے ڈاؤن لوڈز بھی حذف کر دیں گی۔</string>
+    <string name="remove">ہٹائیں</string>
 </resources>

@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">Google ist nicht erreichbar. Prüfe deine Verbindung und versuche es noch einmal.</string>
     <string name="sign_in_refused">Google hat diese Anmeldung nicht akzeptiert. Versuche es in ein paar Minuten noch einmal.</string>
     <string name="try_again">Erneut versuchen</string>
+    <string name="no_accounts">Noch keine Konten. Melde dich in einer gepatchten App wie YouTube an, dann erscheint das Konto hier.</string>
+    <string name="used_by">Verwendet von <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">Von keiner App verwendet</string>
+    <string name="remove_account"><xliff:g id="account">%1$s</xliff:g> entfernen?</string>
+    <string name="remove_account_message">Apps, die dieses Konto verwenden, werden abgemeldet. YouTube und YouTube Music löschen außerdem, was du darin heruntergeladen hast.</string>
+    <string name="remove">Entfernen</string>
 </resources>

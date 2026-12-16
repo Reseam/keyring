@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">No se pudo conectar con Google. Comprueba tu conexión e inténtalo de nuevo.</string>
     <string name="sign_in_refused">Google no aceptó este inicio de sesión. Inténtalo de nuevo en unos minutos.</string>
     <string name="try_again">Reintentar</string>
+    <string name="no_accounts">Aún no hay cuentas. Inicia sesión desde una app parcheada, como YouTube, y la cuenta aparecerá aquí.</string>
+    <string name="used_by">La usan: <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">Ninguna app la usa</string>
+    <string name="remove_account">¿Quitar <xliff:g id="account">%1$s</xliff:g>?</string>
+    <string name="remove_account_message">Se cerrará la sesión en las apps que usan esta cuenta. YouTube y YouTube Music también eliminarán lo que hayas descargado en ellas.</string>
+    <string name="remove">Quitar</string>
 </resources>

@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">Google に接続できませんでした。接続を確認して、もう一度お試しください。</string>
     <string name="sign_in_refused">Google がこのログインを受け付けませんでした。数分後にもう一度お試しください。</string>
     <string name="try_again">再試行</string>
+    <string name="no_accounts">アカウントはまだありません。YouTube など、パッチを適用したアプリからログインすると、ここに表示されます。</string>
+    <string name="used_by">使用中のアプリ: <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">使用しているアプリはありません</string>
+    <string name="remove_account"><xliff:g id="account">%1$s</xliff:g> を削除しますか?</string>
+    <string name="remove_account_message">このアカウントを使用しているアプリはログアウトされます。YouTube と YouTube Music では、ダウンロードしたものも削除されます。</string>
+    <string name="remove">削除</string>
 </resources>

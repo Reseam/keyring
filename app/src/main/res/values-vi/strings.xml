@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">Không thể kết nối với Google. Hãy kiểm tra kết nối rồi thử lại.</string>
     <string name="sign_in_refused">Google không chấp nhận lần đăng nhập này. Hãy thử lại sau vài phút.</string>
     <string name="try_again">Thử lại</string>
+    <string name="no_accounts">Chưa có tài khoản nào. Hãy đăng nhập từ một ứng dụng đã vá, chẳng hạn như YouTube, rồi tài khoản sẽ hiện ở đây.</string>
+    <string name="used_by">Được dùng bởi <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">Không ứng dụng nào dùng</string>
+    <string name="remove_account">Xóa <xliff:g id="account">%1$s</xliff:g>?</string>
+    <string name="remove_account_message">Các ứng dụng dùng tài khoản này sẽ bị đăng xuất. YouTube và YouTube Music cũng xóa những gì bạn đã tải xuống.</string>
+    <string name="remove">Xóa</string>
 </resources>

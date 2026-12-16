@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">Не вдалося зв’язатися з Google. Перевірте з’єднання та спробуйте ще раз.</string>
     <string name="sign_in_refused">Google не прийняв цей вхід. Спробуйте ще раз за кілька хвилин.</string>
     <string name="try_again">Спробувати ще</string>
+    <string name="no_accounts">Акаунтів ще немає. Увійдіть у пропатченому застосунку, наприклад YouTube, і акаунт з’явиться тут.</string>
+    <string name="used_by">Використовують: <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">Не використовується застосунками</string>
+    <string name="remove_account">Видалити <xliff:g id="account">%1$s</xliff:g>?</string>
+    <string name="remove_account_message">Застосунки, які використовують цей акаунт, вийдуть із нього. YouTube і YouTube Music також видалять усе, що ви в них завантажили.</string>
+    <string name="remove">Видалити</string>
 </resources>

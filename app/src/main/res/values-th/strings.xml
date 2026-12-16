@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">ติดต่อ Google ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</string>
     <string name="sign_in_refused">Google ไม่ยอมรับการลงชื่อเข้าใช้นี้ ลองอีกครั้งในอีกไม่กี่นาที</string>
     <string name="try_again">ลองอีกครั้ง</string>
+    <string name="no_accounts">ยังไม่มีบัญชี ลงชื่อเข้าใช้จากแอปที่แพตช์แล้ว เช่น YouTube แล้วบัญชีจะแสดงที่นี่</string>
+    <string name="used_by">ใช้โดย <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">ไม่มีแอปใดใช้</string>
+    <string name="remove_account">นำ <xliff:g id="account">%1$s</xliff:g> ออกไหม</string>
+    <string name="remove_account_message">แอปที่ใช้บัญชีนี้จะออกจากระบบ YouTube และ YouTube Music จะลบรายการที่คุณดาวน์โหลดไว้ด้วย</string>
+    <string name="remove">นำออก</string>
 </resources>

@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">Não foi possível acessar o Google. Verifique sua conexão e tente de novo.</string>
     <string name="sign_in_refused">O Google não aceitou este login. Tente de novo em alguns minutos.</string>
     <string name="try_again">Tentar de novo</string>
+    <string name="no_accounts">Nenhuma conta ainda. Faça login em um app com patches, como o YouTube, e a conta vai aparecer aqui.</string>
+    <string name="used_by">Usada por <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">Nenhum app usa esta conta</string>
+    <string name="remove_account">Remover <xliff:g id="account">%1$s</xliff:g>?</string>
+    <string name="remove_account_message">Os apps que usam esta conta serão desconectados. O YouTube e o YouTube Music também vão excluir o que você baixou neles.</string>
+    <string name="remove">Remover</string>
 </resources>

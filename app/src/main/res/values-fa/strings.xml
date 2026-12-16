@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">دسترسی به Google ممکن نشد. اتصال خود را بررسی کنید و دوباره امتحان کنید.</string>
     <string name="sign_in_refused">Google این ورود را نپذیرفت. چند دقیقهٔ دیگر دوباره امتحان کنید.</string>
     <string name="try_again">امتحان دوباره</string>
+    <string name="no_accounts">هنوز حسابی وجود ندارد. از یک برنامهٔ وصله‌شده مانند YouTube وارد شوید تا حساب اینجا نشان داده شود.</string>
+    <string name="used_by">استفاده در <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">هیچ برنامه‌ای از آن استفاده نمی‌کند</string>
+    <string name="remove_account"><xliff:g id="account">%1$s</xliff:g> حذف شود؟</string>
+    <string name="remove_account_message">برنامه‌هایی که از این حساب استفاده می‌کنند از حساب خارج می‌شوند. YouTube و YouTube Music بارگیری‌هایتان را هم حذف می‌کنند.</string>
+    <string name="remove">حذف</string>
 </resources>

@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">無法連線至 Google。請檢查網路連線，然後再試一次。</string>
     <string name="sign_in_refused">Google 未接受這次登入。請過幾分鐘再試一次。</string>
     <string name="try_again">再試一次</string>
+    <string name="no_accounts">還沒有帳號。從 YouTube 等修補後的應用程式登入後，帳號會顯示在這裡。</string>
+    <string name="used_by">使用此帳號的應用程式：<xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">沒有應用程式使用</string>
+    <string name="remove_account">要移除 <xliff:g id="account">%1$s</xliff:g> 嗎？</string>
+    <string name="remove_account_message">使用此帳號的應用程式會登出。YouTube 和 YouTube Music 也會刪除你在其中下載的內容。</string>
+    <string name="remove">移除</string>
 </resources>

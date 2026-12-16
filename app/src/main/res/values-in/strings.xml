@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">Tidak dapat menghubungi Google. Periksa koneksi Anda, lalu coba lagi.</string>
     <string name="sign_in_refused">Google tidak menerima login ini. Coba lagi dalam beberapa menit.</string>
     <string name="try_again">Coba lagi</string>
+    <string name="no_accounts">Belum ada akun. Login dari aplikasi yang di-patch, seperti YouTube, lalu akun akan muncul di sini.</string>
+    <string name="used_by">Digunakan oleh <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">Tidak digunakan aplikasi apa pun</string>
+    <string name="remove_account">Hapus <xliff:g id="account">%1$s</xliff:g>?</string>
+    <string name="remove_account_message">Aplikasi yang menggunakan akun ini akan logout. YouTube dan YouTube Music juga akan menghapus hasil download Anda.</string>
+    <string name="remove">Hapus</string>
 </resources>

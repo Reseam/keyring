@@ -5,4 +5,10 @@
     <string name="sign_in_unreachable">Nie udało się połączyć z Google. Sprawdź połączenie i spróbuj ponownie.</string>
     <string name="sign_in_refused">Google nie zaakceptował tego logowania. Spróbuj ponownie za kilka minut.</string>
     <string name="try_again">Spróbuj ponownie</string>
+    <string name="no_accounts">Nie ma jeszcze kont. Zaloguj się w załatanej aplikacji, np. YouTube, a konto pojawi się tutaj.</string>
+    <string name="used_by">Używane przez: <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">Nieużywane przez żadną aplikację</string>
+    <string name="remove_account">Usunąć <xliff:g id="account">%1$s</xliff:g>?</string>
+    <string name="remove_account_message">Aplikacje używające tego konta zostaną wylogowane. YouTube i YouTube Music usuną też to, co w nich pobrano.</string>
+    <string name="remove">Usuń</string>
 </resources>
