@@ -1,6 +1,6 @@
 # Reseam Keyring
 
-Patched apps use Reseam Keyring to sign in to your Google account. The first time you sign in, the patched app asks Reseam Manager to install it, or installs it itself when you don't have Reseam Manager. It has no icon on your home screen, and you can find it in Android's app list.
+Patched apps use Reseam Keyring to sign in to your Google account. The first time you sign in, the patched app asks Reseam Manager to install it, or installs it itself when you don't have Reseam Manager. Its icon opens the list of your accounts, where you can see which apps use each one and remove it. You can hide the icon in Reseam Manager, under Settings > Advanced.
 
 ## What it does
 

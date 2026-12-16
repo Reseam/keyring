@@ -43,5 +43,23 @@
             android:name=".AccountsActivity"
             android:exported="false"
             android:theme="@style/Theme.Keyring.Accounts" />
+
+        <!-- Off until Keyring first runs, see LauncherIcon. -->
+        <activity-alias
+            android:name=".Launcher"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity=".AccountsActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- Reseam Manager turns the icon on and off here; the provider checks who is calling. -->
+        <provider
+            android:name=".LauncherIconProvider"
+            android:authorities="app.reseam.keyring.launcher"
+            android:exported="true" />
     </application>
 </manifest>

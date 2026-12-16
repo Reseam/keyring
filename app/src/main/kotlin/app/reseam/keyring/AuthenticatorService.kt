@@ -23,6 +23,11 @@ private const val RESULT_SCOPES = "scopes"
 
 /** Owns [ACCOUNT_TYPE]. Patched apps reach it only through Android's AccountManager, which names the caller. */
 class AuthenticatorService : Service() {
+    override fun onCreate() {
+        super.onCreate()
+        LauncherIcon(this).showUnlessHidden()
+    }
+
     override fun onBind(intent: Intent): IBinder = Authenticator(this).iBinder
 }
 
