@@ -70,6 +70,13 @@ internal val CLIENTS = listOf(
         audiences = setOf("630457285321-d5nmkpnjktjoeh426nvdu40rch1b1qe0.apps.googleusercontent.com"),
     ),
     Client(
+        name = "Reddit",
+        packageName = "com.reddit.frontpage",
+        googlePackage = "com.reddit.frontpage",
+        signature = "8bca1dda8b2418e5300fc91ac43bbf211290792e",
+        audiences = setOf("933360113277-g4k2347k1vc7eilji66hmo5jnopqsdfg.apps.googleusercontent.com"),
+    ),
+    Client(
         name = "Facebook",
         packageName = "app.reseam.android.facebook",
         googlePackage = "com.facebook.katana",

@@ -11,6 +11,7 @@
         <package android:name="app.reseam.android.apps.youtube.music" />
         <package android:name="app.reseam.android.pinterest" />
         <package android:name="app.reseam.android.deezer" />
+        <package android:name="com.reddit.frontpage" />
         <package android:name="app.reseam.android.facebook" />
         <package android:name="app.reseam.android.messenger" />
     </queries>
