@@ -38,5 +38,10 @@
             android:enableOnBackInvokedCallback="false"
             android:exported="true"
             android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".AccountsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Keyring.Accounts" />
     </application>
 </manifest>

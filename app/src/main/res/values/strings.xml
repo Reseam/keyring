@@ -6,4 +6,10 @@
     <string name="sign_in_unreachable">Couldn\'t reach Google. Check your connection and try again.</string>
     <string name="sign_in_refused">Google didn\'t accept this sign-in. Try again in a few minutes.</string>
     <string name="try_again">Try again</string>
+    <string name="no_accounts">No accounts yet. Sign in from a patched app, such as YouTube, and the account shows here.</string>
+    <string name="used_by">Used by <xliff:g id="apps">%1$s</xliff:g></string>
+    <string name="used_by_none">Not used by any app</string>
+    <string name="remove_account">Remove <xliff:g id="account">%1$s</xliff:g>?</string>
+    <string name="remove_account_message">Apps that use this account are signed out. YouTube and YouTube Music also delete what you downloaded in them.</string>
+    <string name="remove">Remove</string>
 </resources>

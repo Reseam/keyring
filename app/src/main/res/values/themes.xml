@@ -7,4 +7,6 @@
         <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
         <item name="android:windowLightStatusBar">true</item>
     </style>
+
+    <style name="Theme.Keyring.Accounts" parent="android:Theme.DeviceDefault.Light" />
 </resources>

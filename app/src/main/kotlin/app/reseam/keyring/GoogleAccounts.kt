@@ -30,6 +30,13 @@ internal class GoogleAccounts(context: Context) {
         manager.setAccountVisibility(account, client.packageName, AccountManager.VISIBILITY_VISIBLE)
     }
 
+    fun remove(account: Account) {
+        manager.removeAccountExplicitly(account)
+    }
+
+    /** The apps that may use [account]. */
+    fun clients(account: Account): List<Client> = CLIENTS.filter { isGranted(account, it) }
+
     fun isGranted(account: Account, client: Client): Boolean =
         when (manager.getAccountVisibility(account, client.packageName)) {
             AccountManager.VISIBILITY_VISIBLE, AccountManager.VISIBILITY_USER_MANAGED_VISIBLE -> true

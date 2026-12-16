@@ -40,7 +40,7 @@ private val YOUTUBE_SCOPES = setOf(
     "${SCOPE}notifications",
 )
 
-private val CLIENTS = listOf(
+internal val CLIENTS = listOf(
     Client(
         name = "YouTube",
         packageName = "app.reseam.android.youtube",
