@@ -18,6 +18,7 @@ import java.util.Locale
 private const val PLAY_SERVICES = "com.google.android.gms"
 private const val AUTH_URL = "https://android.googleapis.com/auth"
 private const val GMS_SIGNATURE = "38918a453d07199354f8b19af05ec6562ced5788"
+private const val TIMEOUT_MILLIS = 15_000
 
 internal class AuthException(val error: String) : IOException(error)
 
@@ -88,6 +89,8 @@ internal class GoogleAuthClient(context: Context) {
         val body = form.joinToString("&") { (key, value) -> "${Uri.encode(key)}=${Uri.encode(value)}" }
         val connection = URL(AUTH_URL).openConnection() as HttpURLConnection
         return connection.run {
+            connectTimeout = TIMEOUT_MILLIS
+            readTimeout = TIMEOUT_MILLIS
             doOutput = true
             setRequestProperty("Content-Type", "application/x-www-form-urlencoded")
             setRequestProperty("User-Agent", "GoogleAuth/1.4 (${Build.DEVICE} ${Build.ID})")

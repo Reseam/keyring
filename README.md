@@ -8,7 +8,7 @@ You sign in on Google's own page, inside Reseam Keyring. It keeps the login, and
 
 - **Your password:** you type it on Google's page. Patched apps never see it, and Reseam Keyring doesn't store it.
 - **Your login:** Android stores it on your phone. It is only ever sent to Google.
-- **Permissions:** internet access, to reach Google. Nothing else.
+- **Permissions:** internet access, to reach Google, and permission to ask Android to let it run in the background. Nothing else.
 - **Which apps can use it:** only the ones listed in [Clients.kt](app/src/main/kotlin/app/reseam/keyring/Clients.kt), and only with an account you picked for them.
 
 Reseam Keyring can't make a bad patch safe. A patch inside YouTube can use the access YouTube has, and any app can show a fake login page. Only install patches from people you trust.
