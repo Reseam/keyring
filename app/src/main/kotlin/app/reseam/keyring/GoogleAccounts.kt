@@ -11,6 +11,8 @@ internal const val ACCOUNT_TYPE = "app.reseam.keyring.google"
 private const val USER_DATA_ACCOUNT_ID = "accountId"
 // A token is refreshed this long before Google lets it expire, so a request never carries a dead one.
 private const val EXPIRY_MARGIN_SECONDS = 300
+private const val BAD_AUTHENTICATION = "BadAuthentication"
+private const val USER_DATA_REFUSED = "refused"
 
 /** The Google accounts on this phone. Android stores their master tokens and which apps may use them. */
 internal class GoogleAccounts(context: Context) {
@@ -23,12 +25,16 @@ internal class GoogleAccounts(context: Context) {
         val credentials = google.signIn(oauthToken)
         val account = Account(credentials.email, ACCOUNT_TYPE)
         if (!manager.addAccountExplicitly(account, credentials.masterToken, null)) manager.setPassword(account, credentials.masterToken)
+        manager.setUserData(account, USER_DATA_REFUSED, null)
         return account
     }
 
     fun grant(account: Account, client: Client) {
         manager.setAccountVisibility(account, client.packageName, AccountManager.VISIBILITY_VISIBLE)
     }
+
+    /** Whether Google no longer accepts the login, as after a changed password. Only a new sign-in helps. */
+    fun isRefused(account: Account): Boolean = manager.getUserData(account, USER_DATA_REFUSED) != null
 
     fun remove(account: Account) {
         manager.removeAccountExplicitly(account)
@@ -50,8 +56,13 @@ internal class GoogleAccounts(context: Context) {
     }
 
     private fun request(account: Account, client: Client, type: String, options: String? = null): AppToken {
-        val masterToken = manager.getPassword(account) ?: throw AuthException("BadAuthentication")
-        return google.appToken(account.name, masterToken, client, type, options)
+        val masterToken = manager.getPassword(account) ?: throw AuthException(BAD_AUTHENTICATION)
+        return try {
+            google.appToken(account.name, masterToken, client, type, options)
+        } catch (exception: AuthException) {
+            if (exception.error == BAD_AUTHENTICATION) manager.setUserData(account, USER_DATA_REFUSED, "true")
+            throw exception
+        }
     }
 
     // Google sends the ID with any token, so one for the basic profile scope fetches it.

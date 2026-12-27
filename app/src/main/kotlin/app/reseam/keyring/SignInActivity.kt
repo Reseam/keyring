@@ -47,7 +47,8 @@ class SignInActivity : Activity() {
         AlertDialog.Builder(this)
             .setTitle(getString(R.string.sign_in_to, client.name))
             .setItems((known.map { it.name } + getString(R.string.add_account)).toTypedArray()) { _, index ->
-                known.getOrNull(index)?.let(::succeed) ?: openPage()
+                val account = known.getOrNull(index)
+                if (account == null || accounts.isRefused(account)) openPage() else succeed(account)
             }
             .setOnCancelListener { finish() }
             .show()
