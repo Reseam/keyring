@@ -77,6 +77,13 @@ internal val CLIENTS = listOf(
         audiences = setOf("933360113277-g4k2347k1vc7eilji66hmo5jnopqsdfg.apps.googleusercontent.com"),
     ),
     Client(
+        name = "Nothing X",
+        packageName = "com.nothing.smartcenter",
+        googlePackage = "com.nothing.smartcenter",
+        signature = "54f2dc06e05e44c9a5e54068a46a21932e0ff5a5",
+        audiences = setOf("65319385718-ao7mdi1l4bmtsvfp8ff3n2g319c377f2.apps.googleusercontent.com"),
+    ),
+    Client(
         name = "Facebook",
         packageName = "app.reseam.android.facebook",
         googlePackage = "com.facebook.katana",
