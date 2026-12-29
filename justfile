@@ -1,7 +1,7 @@
 export GRADLE_OPTS := "-Xmx1g"
 
 gradle := "./gradlew --no-daemon -Dorg.gradle.jvmargs=-Xmx1536m"
-engine := "1.6.0"
+engine := "1.8.2"
 reseam := "build/engine/reseam"
 
 check:
